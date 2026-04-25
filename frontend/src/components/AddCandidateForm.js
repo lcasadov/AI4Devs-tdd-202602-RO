@@ -158,7 +158,7 @@ const AddCandidateForm = () => {
                             <Form.Group controlId="cv">
                                 <Form.Label>CV</Form.Label>
                                 <FileUploader
-                                    onChange={handleCVUpload}
+                                    onChange={() => {}}
                                     onUpload={handleCVUpload}
                                     className="shadow-sm"
                                 />
